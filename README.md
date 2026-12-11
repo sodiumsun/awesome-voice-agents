@@ -441,6 +441,7 @@ Use these resources to choose an evaluation layer that matches the user outcome.
 | Name | Description | Notes |
 |------|-------------|-------|
 | [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | Source-audited map of 13 public benchmarks with machine-readable capability and license fields, plus a practical selection guide. | 13 个公开基准的来源审计地图；含机器可读能力/许可字段与选型指南 |
+| [TestMu AI Venus](https://www.testmuai.com/venus/) | Research text-to-speech model for voice agent test calls. One request sets the simulated caller's voice, accent, emotion and in-speech sounds such as a breath or a laugh. Not publicly available yet. | 研究阶段的 TTS 模型，用于语音 Agent 测试中的模拟来电，可设定声音、口音、情绪与呼吸声/笑声；暂未公开 |
 | [VoiceAgentBench](https://github.com/ola-krutrim/VoiceAgentBench) | Audio-backed benchmark for single, parallel, sequential, multi-turn, and safety-focused tool calls. | 覆盖单工具、并行/顺序调用、多轮与安全拒绝 |
 | [EVA](https://github.com/ServiceNow/eva) | End-to-end framework scoring both task accuracy and spoken conversation experience over complete voice-agent interactions. | 同时评测完整语音交互的任务准确性与对话体验 |
 | [VoiceComputerBench / TalkAct](https://github.com/19PINE-AI/TalkAct) | Real-time voice conversations coupled to Playwright browser tasks, with verifiable task outcomes. | 实时语音对话结合浏览器操作，并验证任务结果 |
